@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-27 21:39",
+  "updated": "2026-12-27 21:44",
   "sources": [
     {
       "name": "广州市教育局",
       "url": "https://jyj.gz.gov.cn/yw/tzgg/index.html",
       "region": "广州",
-      "status": "成功 · 19 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "广州市人社局",
       "url": "https://rsj.gz.gov.cn/ywzt/rszdgg/sydwgkzp/sydwzpgg/index.html",
       "region": "广州",
-      "status": "成功 · 4 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深圳市教育局公办学校",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "深圳市教育局公告",
       "url": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 20 条"
     },
     {
       "name": "深圳市人社局",
       "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 21 条"
     },
     {
       "name": "深汕教育服务",
       "url": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/tz/index.html",
       "region": "深汕",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "深汕人员招聘",
       "url": "https://www.szss.gov.cn/zzlm/rsxx/ryzp/index.html",
       "region": "深汕",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "深汕公告通知",
       "url": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/ggtz/index.html",
       "region": "深汕",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "黄埔区招聘公告",
@@ -59,7 +59,7 @@
       "name": "福田招考",
       "url": "https://www.szft.gov.cn/xxgk/ztbd/ftqzkzl/index.html",
       "region": "深圳",
-      "status": "失败 · 连接超时"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "宝安区教育局",
@@ -71,25 +71,25 @@
       "name": "龙岗区教育局",
       "url": "https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "龙华区教育局",
       "url": "https://www.szlhq.gov.cn/bmxxgk/jyj/dtxx_124232/zpxx/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "光明区招考",
       "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "大鹏新区招考",
       "url": "https://www.dpxq.gov.cn/xxgk/xxgk/rsxx/zkzp_94974/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "海珠区招聘",
@@ -161,25 +161,25 @@
       "name": "深圳政府在线招考",
       "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 10 条"
     },
     {
       "name": "深圳政府在线学校",
       "url": "https://www.sz.gov.cn/school/tzgg/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 10 条"
     },
     {
       "name": "深圳市考试院",
       "url": "https://hrss.sz.gov.cn/szksy/zwgk/tzgg/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 证书校验失败"
     },
     {
       "name": "南山区教育招聘",
       "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 20 条"
     },
     {
       "name": "宝安区人员招聘",
@@ -192,6 +192,18 @@
       "url": "https://www.egsssy.cn/sys-nr/?g=13",
       "region": "深汕",
       "status": "成功 · 20 条"
+    },
+    {
+      "name": "深圳中学通知公告",
+      "url": "https://www.shenzhong.net/textnewslist_25.html",
+      "region": "深圳",
+      "status": "成功 · 15 条"
+    },
+    {
+      "name": "深圳外国语学校教师招聘",
+      "url": "https://www.sfls.net.cn/recruit/123_1.html",
+      "region": "深圳",
+      "status": "成功 · 8 条"
     }
   ],
   "current": [
@@ -294,14 +306,14 @@
   ],
   "log": [
     {
-      "time": "2026-12-27 21:39",
+      "time": "2026-12-27 21:44",
       "found": 3,
       "added": 3,
-      "success": 15,
-      "total": 32
+      "success": 20,
+      "total": 34
     }
   ],
   "todo": [],
-  "articles": 3,
-  "graduateNotices": 1
+  "articles": 10,
+  "graduateNotices": 4
 }
