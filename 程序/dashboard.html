@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#554393">
+<meta name="apple-mobile-web-app-title" content="教师招聘">
+<meta name="robots" content="noindex,nofollow">
+<title>信息技术教师招聘 · 广州、深圳、深汕</title>
+<style>
+:root{--ink:#1e243a;--muted:#5c667b;--edge:#dde3ed;--violet:#55409d;--faint:#f0edfc;--green:#08745e;--mint:#e5f6ef;--ochre:#88530c;--sun:#fff3d8;--slate:#edf1f6;--white:#fff;--r:16px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f8fc;font:14px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}a{color:var(--violet);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{border:0;background:none;padding:0}button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #9c8fd8;outline-offset:2px}svg{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle}p,h1,h2,h3{margin:0}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.mute{color:var(--muted)}.sm{font-size:13px}.wrapper{margin:auto;width:min(1200px,calc(100% - 88px))}.top{background:#fff;border-bottom:1px solid var(--edge)}.top .wrapper{padding-top:30px}.brand{display:flex;align-items:center;gap:15px}.mark{width:52px;height:52px;display:grid;place-items:center;background:#544095;border-radius:15px;color:white;flex:none}.mark svg{width:34px;height:34px;stroke-width:1.55}h1{font-size:clamp(22px,2.2vw,29px);letter-spacing:.055em;line-height:1.4}.brand p{font-size:13px;color:var(--muted);margin-top:3px}.timestamp{display:flex;align-items:center;justify-content:end;gap:7px;color:var(--muted);font-size:13px}.top-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.export{display:inline-flex;gap:6px;align-items:center;color:var(--violet);border:1px solid #cec8e7;border-radius:9px;font-size:13px;padding:7px 13px;font-weight:600;background:#fff}.export:hover{background:var(--faint);text-decoration:none}
+nav{display:flex;gap:32px;margin-top:22px}nav a{color:var(--muted);padding:7px 4px 13px;line-height:1.5;font-size:15px;font-weight:600;border-bottom:3px solid transparent;margin-bottom:-1px}nav a:hover{text-decoration:none;color:var(--violet)}nav a[aria-current=page]{color:var(--violet);border-color:var(--violet)}
+main{padding:24px 0 36px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:white;border:1px solid var(--edge);border-radius:var(--r);padding:22px 0}.metric{padding:0 25px;border-right:1px solid var(--edge);display:flex;align-items:center;gap:14px}.metric:last-child{border:0}.metric .icon{display:grid;place-items:center;background:var(--faint);color:var(--violet);width:42px;height:42px;border-radius:13px;flex:none}.metric svg{width:23px;height:23px}.metric .good{background:var(--mint);color:var(--green)}.metric .warn{background:var(--sun);color:var(--ochre)}.metric .neutral{background:#eaf1fd;color:#325d9d}.metric strong{display:block;font-size:27px;font-weight:680;line-height:1.35}.metric span{font-size:13px;color:var(--muted)}
+.note{display:flex;align-items:flex-start;gap:8px;margin:12px 0 21px;color:var(--muted);font-size:13px}.note svg{margin-top:3px}.note.warning{color:var(--ochre);background:var(--sun);border-radius:9px;padding:10px 14px}.note a{font-weight:600}
+.panel{background:white;border:1px solid var(--edge);border-radius:var(--r);box-shadow:0 6px 16px #19254e03}.filters{padding:20px 23px 16px}.searchrow{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.searchbox{display:flex;align-items:center;border:1px solid #d1d9e6;background:#fafbfd;padding:0 12px;border-radius:10px;gap:8px;flex:1;min-width:155px;max-width:480px;color:var(--muted)}.searchbox:focus-within{border-color:#8d7ac7;box-shadow:0 0 0 3px var(--faint)}.searchbox input{background:none;border:none;outline:none;width:100%;min-width:0;color:var(--ink);padding:10px 0;font-size:14px}.searchbox input::placeholder{color:#6d778b}.filters select{border:1px solid #d1d9e6;background:#fff;border-radius:9px;padding:8px;min-width:110px;font-size:13px;height:41px}.chips{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.chips button{padding:6px 13px;color:var(--muted);border-radius:8px;font-size:14px}.chips button:hover,.shortcut:hover{background:#f5f3fc}.chips button[aria-pressed=true]{background:var(--faint);color:var(--violet);font-weight:600}.modes{padding-top:14px}.shortcut{color:var(--violet);border-radius:7px;display:inline-flex;align-items:center;gap:5px;padding:5px 8px;font-size:13px}.shortcut[aria-pressed=true]{background:var(--faint)}.reset{font-size:13px;color:var(--muted);padding:6px}.reset:hover{color:var(--violet)}.result-title{padding:14px 23px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--edge);background:#fafbfd}.result-title h2{font-size:15px;letter-spacing:.02em}.result-title b{color:var(--violet);padding:0 2px}.result-title label{color:var(--muted);font-size:13px;display:flex;gap:6px;align-items:center;cursor:pointer}input[type=checkbox]{width:16px;height:16px;accent-color:var(--violet);margin:0}
+.job{padding:21px 23px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.05fr) minmax(165px,.65fr);gap:10px 24px;border-top:1px solid var(--edge);overflow-wrap:anywhere}.job:last-child{border-radius:0 0 var(--r) var(--r)}.job:hover{background:#fbfcff}.job h3{font-size:17px;line-height:1.5;letter-spacing:.01em;margin:5px 0;font-weight:650}.job .role{font-size:15px;color:#33405c;line-height:1.55;font-weight:600}.job .brief{display:flex;flex-direction:column;gap:6px}.job .attrs{color:var(--muted);font-size:13px}.job .loc{display:flex;gap:5px;align-items:center;color:var(--muted);font-size:13px}.tag{display:inline-flex;align-items:center;gap:3px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--slate);color:#4d5a72;font-size:12px}.tag.good{color:var(--green);background:var(--mint)}.tag.warn{background:var(--sun);color:var(--ochre)}.tag.fresh{color:var(--violet);background:var(--faint)}.job .right{text-align:right}.job time{display:block;font-size:13px;line-height:1.65;margin-top:6px}.job time.em{color:var(--green);font-weight:600}.job .links{display:flex;align-items:center;gap:14px;justify-content:flex-end;flex-wrap:wrap;margin-top:8px}.links a{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:3px}.links svg{width:14px;height:14px}.job .more{grid-column:1/-1;color:#414e64;font-size:13px}.job .more p{margin:3px 0}.job .more summary{color:var(--violet);display:inline-flex;align-items:center;gap:3px}.job .more summary svg{width:15px;height:15px}.job .match{display:flex;align-items:baseline;gap:7px;margin:1px 0 4px;color:#584584}.match b{flex:none;font-size:12px;background:var(--faint);border-radius:5px;padding:1px 7px}.expanded{padding:10px 14px;margin-top:7px;border-radius:8px;background:#f6f8fc}
+.empty{border-top:1px solid var(--edge);text-align:center;padding:42px 18px}.empty>svg{color:#9181c9;width:37px;height:37px}.empty h3{font-size:17px;margin:10px 0 5px}.empty p{font-size:14px;color:var(--muted)}.empty button{color:var(--violet);font-weight:600;margin-top:12px}.lower{margin-top:14px}summary{list-style:none}summary::-webkit-details-marker{display:none}.lower>summary{display:flex;align-items:center;gap:9px;justify-content:space-between;padding:15px 22px;font-size:14px;font-weight:600}.lower>summary span{display:flex;align-items:center;gap:8px}.lower>summary span:last-child{font-weight:400;font-size:13px;color:var(--muted)}details[open]>summary .arrow{transform:rotate(180deg)}.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px;padding:18px 22px;border-top:1px solid var(--edge)}.source-grid>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;font-size:13px;overflow-wrap:anywhere}.source-grid .tag{max-width:210px;font-weight:400}.audit{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:right;white-space:nowrap}td,th{padding:10px 20px;border-top:1px solid var(--edge)}th{color:var(--muted);font-weight:500;background:#fafbfd}td:first-child,th:first-child{text-align:left}footer{color:var(--muted);font-size:12px;margin:18px 0 0;line-height:1.85}
+@media(max-width:1000px){.wrapper{width:calc(100% - 40px)}.metric{padding:0 16px;gap:10px}.metric .icon{width:36px;height:36px}.metric strong{font-size:24px}.job{gap:10px 17px}.source-grid{grid-template-columns:1fr}.top-tools{gap:9px}.timestamp{font-size:12px}.searchrow{gap:10px}.searchbox{max-width:none}}
+@media(max-width:800px){.top .wrapper{padding-top:20px}.top-tools{width:100%;justify-content:space-between;margin-top:5px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));padding:0}.metric{padding:12px 14px}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--edge)}.searchbox{flex:1 1 100%}.searchrow>.row{width:100%}.filters select{flex:1;min-width:0}.job{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:17px}.job .right{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;text-align:left}.job .links,.job time{margin:0}.job .brief{grid-column:1/-1;gap:3px}.job>div:first-child{grid-column:1/-1}.job h3{margin:6px 0 0}.job>.more{border-top:1px dashed #e0e5ee;padding-top:9px}.filters,.result-title{padding:14px 17px}.note{margin-bottom:14px}.lower>summary{padding:13px 16px}.chips button{padding:5px 11px}.source-grid{padding:15px}.source-grid .tag{max-width:150px}.modes{gap:8px}.shortcut{padding:4px 0}nav{margin-top:7px}main{padding-top:16px}.wrapper{width:calc(100% - 28px)}}
+@media(max-width:490px){.mark{width:41px;height:41px;border-radius:12px}.mark svg{width:28px;height:28px}.brand{gap:10px}.brand p{font-size:12px}.timestamp{font-size:11px}.export{padding:6px 9px;font-size:12px}.filters{padding:13px}.job{padding:15px}.metric{padding:12px 10px;gap:8px}.metric .icon{height:31px;width:31px;border-radius:10px}.metric svg{width:19px;height:19px}.metric span{font-size:12px}.metric strong{font-size:22px}.job .attrs{font-size:12.5px}.chips{justify-content:space-between;width:100%}.chips button{padding:5px 10px}td,th{padding:8px 11px}.lower>summary{padding:13px}.result-title{padding:12px 14px}.job time{font-size:12px}.source-grid .tag{max-width:130px}.job .loc{font-size:12px}.modes>.row{justify-content:space-between;width:100%}.sm{font-size:12px}}
+@media print{body{background:white}.wrapper{width:100%}.top-tools a,nav,.filters,.lower,.result-title label,.job .more summary{display:none}.job{break-inside:avoid}.panel{box-shadow:none}}
+.trend{margin:0 0 18px;background:#fff;border:1px solid #d8dfed;border-radius:15px;padding:14px 22px 12px}.trendheader{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;font-size:13px}.bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin-top:7px}.bars button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;border-radius:6px;font-size:12px;color:#53657e;min-height:86px}.bars button:hover,.bars [aria-pressed=true]{background:#efecff;color:#43328d}.bars i{width:57%;max-width:42px;background:#7865b4;border-radius:4px 4px 1px 1px}.bars [aria-pressed=true] i{background:#4f318c}.bars button span{padding-bottom:3px}.bars button:disabled{opacity:.6;cursor:auto}.trend .legend{font-size:12px;color:#546783}.trend .action{font-weight:600;color:var(--violet)}.facets{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;font-size:13px;padding-top:12px}.facets label{display:flex;align-items:center;gap:7px;cursor:pointer}.facets input{margin:0;accent-color:#554393;width:16px;height:16px}
+@media(max-width:650px){.trend{padding:12px}.bars{gap:1px}.bars button{font-size:11px}.trend .legend{font-size:11px}.facets{gap:8px 12px}.facets label{font-size:12px}.trendheader{font-size:12px}}
+#todo a{display:block;padding:12px 16px;line-height:1.7;border-top:1px solid #e3e8f4;overflow-wrap:anywhere}
+@media(max-width:600px){.top-tools{flex-wrap:wrap}.timestamp{font-size:12px}.export{min-height:36px}select,input[type=search]{font-size:16px}.links a, .shortcut, .chips button{min-height:38px}.links a{display:inline-flex;align-items:center}.filters{padding-left:13px;padding-right:13px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<symbol id="i-brand" viewBox="0 0 32 32"><path d="M3 7c4-1 8-1 13 2 5-3 9-3 13-2v18c-4-1-8-1-13 2-5-3-9-3-13-2ZM16 9v18M11 12l-4 4 4 4m10-8 4 4-4 4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7v.4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M2 21h20M5 21V8l7-5 7 5v13M10 21v-6h4v6M5 11H2v10m17-10h3v10"/><circle cx="12" cy="9.5" r="1.5"/></symbol>
+<symbol id="i-role" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V3h8v4M2 11q10 4 20 0M12 13v3"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2m-1-17a4 4 0 0 1 0 8m3 3c3 1 4 2 4 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/><circle cx="12" cy="12" r="10"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2ZM14 2v5h5M9 12h6m-6 4h6"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4 9 15M9 5H4v15h15v-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+</defs>
+</svg>
+<header class="top"><div class="wrapper">
+<div class="row between">
+<div class="brand"><span class="mark"><svg aria-hidden="true"><use href="#i-brand"/></svg></span><div><h1>信息技术教师招聘</h1><p>广州、深圳、深汕特别合作区　社会招聘</p></div></div>
+<div class="top-tools"><span class="timestamp"><svg aria-hidden="true"><use href="#i-clock"/></svg><span id="updated"></span></span>
+<a class="export" id="csv" download><svg aria-hidden="true"><use href="#i-download"/></svg>下载 CSV</a></div></div>
+<nav aria-label="公告时间"><a href="#latest" id="latest">最新招聘</a><a href="#2025" id="archive">2025 回顾</a></nav>
+</div></header>
+<main class="wrapper">
+<noscript>请在浏览器中启用 JavaScript，或打开同目录下的 CSV 文件查看招聘记录。</noscript>
+<section class="metrics" id="metrics" aria-label="概况"></section>
+<div class="note" id="note"><svg aria-hidden="true"><use href="#i-info"/></svg><p id="tip"></p></div>
+<section class="trend" id="trend" hidden><div class="trendheader"><strong>2025 年各月计划名额</strong><span class="legend" id="regionStats"></span><button type="button" id="allMonth" class="action">点柱形筛选月份</button></div><div class="bars" id="bars" aria-label="按公告月份筛选"></div></section>
+<section class="panel" aria-label="筛选与结果">
+<div class="filters">
+<div class="searchrow"><div class="searchbox"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="keyword" placeholder="搜索学校、区县、岗位或专业" aria-label="搜索学校、区县、岗位或专业" autocomplete="off"></div>
+<div class="row">
+<select id="stage" aria-label="学段"><option value="">全部学段</option><option>高中</option><option>初中</option><option>小学</option><option>中职</option><option>其他或未注明</option></select>
+<select id="status" aria-label="岗位状态"></select>
+<button type="button" class="reset" id="reset">重置筛选</button>
+</div></div>
+<div class="row between modes"><div class="chips" id="cities" role="group" aria-label="地区"></div>
+<div class="row"><button id="focus" type="button" class="shortcut"><svg aria-hidden="true"><use href="#i-school"/></svg>清华附中湾区学校</button></div></div>
+<div class="facets"><label><input type="checkbox" id="bian">只看事业编</label><label id="majorLabel"><input type="checkbox" id="major">硕士列出现代教育技术 A040114</label></div>
+</div>
+<div class="result-title"><h2 id="resultCount" aria-live="polite"></h2><label id="moreLabel"><input type="checkbox" id="extra"><span id="moreText"></span></label></div>
+<div id="list"></div></section>
+<details class="panel lower" id="unread" hidden><summary>需要查阅原文的公告 <span id="unreadCount"></span></summary><div id="todo"></div></details>
+<details class="panel lower" id="sources"><summary><span><svg aria-hidden="true"><use href="#i-globe"/></svg>来源状态</span><span><span id="sourceCount"></span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></summary><div id="sourceList" class="source-grid"></div></details>
+<details class="panel lower"><summary><span><svg aria-hidden="true"><use href="#i-clock"/></svg>更新记录</span><span><span id="logCount"></span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></summary>
+<div class="audit"><table><thead><tr><th>北京时间</th><th>发现</th><th>新增</th><th>成功来源</th></tr></thead><tbody id="logs"></tbody></table></div></details>
+<footer>每天按北京时间 08:17 计划扫描公开栏目，实际发布时间可能延迟。自动识别的岗位需自行核对报考资格、专业和任教学段。报名时间均为北京时间，以官方最新公告及岗位表为准。CSV 包含该页完整数据，不受筛选条件影响。</footer>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const node=(tag,cls,content)=>{const x=document.createElement(tag); if(cls)x.className=cls;if(content!==undefined&&content!==null)x.textContent=String(content);return x;};
+function icon(name){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),use=document.createElementNS('http://www.w3.org/2000/svg','use');svg.setAttribute('aria-hidden','true');use.setAttribute('href','#i-'+name);svg.append(use);return svg;}
+function link(url,label,extra=true){
+ let u;
+ try{u=new URL(url);if(!['https:','http:'].includes(u.protocol)||u.username||u.password)return null;}catch{return null;}
+ const x=node('a','',label);x.href=u.href;x.rel='noopener noreferrer';x.target='_blank';if(extra)x.append(icon('ext'));return x;
+}
+const data=JSON.parse(el('data').textContent);
+const arr=x=>Array.isArray(x)?x.filter(v=>v&&typeof v==='object'):[];
+const sources=arr(data.sources),historyRows=arr(data.history),current=arr(data.current),logs=arr(data.log).sort((a,b)=>String(b.time).localeCompare(String(a.time)));
+const good=s=>s.status===true||(/^(ok|成功|正常|可用|已更新|已读取|抓取成功|已连接|访问成功|200)/i.test(String(s.status).trim())&&!/失败|异常|错误|超时/.test(String(s.status)));
+const ok=sources.filter(good).length;
+const join=(...args)=>args.filter(x=>x!==''&&x!==null&&x!==undefined).join('　');
+const norm=v=>String(v??'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const school='清华附中湾区学校';
+let archive=false,city='',baseRows=[],month='';
+function chart(){
+ el('trend').hidden=!archive;
+ el('majorLabel').hidden=!archive;
+ el('moreLabel').hidden=archive;
+ el('status').hidden=archive;
+ if(!archive)return;
+ const items=nRole(historyRows).filter(x=>!city||x.region===city);
+ const counts=Array.from({length:12},(_,i)=>sum(items.filter(x=>Number(x.date.slice(5,7))===i+1)));
+ el('regionStats').textContent=city?(city+'全年样本 '+sum(items)+' 人'):['广州','深圳','深汕'].map(n=>n+' '+sum(items.filter(x=>x.region===n))+' 人').join('　');
+ el('allMonth').textContent=month?'清除 '+month+' 月筛选':'点柱形筛选月份';
+ el('bars').replaceChildren();
+ counts.forEach((count,i)=>{
+ const b=node('button',''),m=String(i+1);
+ b.type='button';b.dataset.month=m;b.setAttribute('aria-label',m+'月 '+count+' 人');
+ b.setAttribute('aria-pressed',String(m===month));b.disabled=!count;
+ const line=node('i','');line.style.height=Math.max(2,Math.round(count*48/Math.max(1,...counts)))+'px';
+ b.append(node('b','',count),line,node('span','',m+'月'));
+ b.onclick=()=>{month=m===month?'':m;render();};el('bars').append(b)
+ });
+}
+el('allMonth').onclick=()=>{month='';render()};
+el('bian').onchange=el('major').onchange=()=>render();
+const countKnown=x=>Number.isInteger(x.count)&&x.count>=0;
+const sum=xs=>xs.reduce((a,x)=>a+(countKnown(x)?x.count:0),0);
+const nRole=xs=>xs.filter(x=>x.verified&&x.status==='已结束');
+const status=x=>x.status||'待核实';
+const active=x=>(x.verified||x.machine)&&['开放','即将开始'].includes(status(x));
+const pending=x=>status(x)==='待核实'||(!x.verified&&!x.machine&&['开放','即将开始'].includes(status(x)));
+const first=x=>archive?(x.verified&&status(x)==='已结束'):(active(x)||pending(x));
+const displayStatus=x=>pending(x)?'待核实':status(x);
+const rank=x=>({'开放':0,'即将开始':1,'待核实':2,'已结束':3,'已取消':4,'未见对口岗位':5,'仅应届':6})[displayStatus(x)]??7;
+function stages(x){
+ const subject=norm(x.role),t=/(初中|高中|小学|中职|高职|职校|职业|中学|中专|职高|高一|高二|高三|初一|初二|初三|普高)/.test(subject)?subject:subject+norm(x.school);
+ const a=[];
+ if(/高中|普通高级中学|高级中学|普高|高[一二三]|初高[中段]/.test(t))a.push('高中');
+ if(/初中|初级中学|初[一二三]|初高[中段]/.test(t))a.push('初中');
+ if(/小学|小初/.test(t))a.push('小学');
+ if(/中职|职业中学|职业技术学校|中专|职高|职校|中等职业/.test(t))a.push('中职');
+ if(!a.length)a.push('其他或未注明');return a;
+}
+function reset(){
+ city='';month='';el('major').checked=el('bian').checked=false;el('keyword').value='';el('stage').value='';el('extra').checked=false;el('status').value='';render();
+}
+function metric(amount,caption,symbol,tone=''){
+ const div=node('div','metric'),art=node('div','icon '+tone),body=node('div');
+ art.append(icon(symbol));body.append(node('strong','',amount),node('span','',caption));div.append(art,body);return div;
+}
+function renderMetrics(){
+ const box=el('metrics'),tip=el('tip');box.replaceChildren();tip.replaceChildren();el('note').classList.toggle('warning',!archive&&(!sources.length||ok<sources.length));
+ if(archive){
+   const a=nRole(historyRows),missing=a.filter(x=>!countKnown(x)).length;
+   box.append(metric(a.length,'已核实岗位','role'),metric(sum(a),'已知招聘名额','people','good'),metric(sum(a.filter(x=>x.kind==='事业编')),'事业编名额','school','neutral'),metric(sum(a.filter(x=>x.kind!=='事业编')),'雇员制名额','file','warn'));
+   tip.textContent='按 2025 年公告日期统计，含跨年报名和兼科岗位。联招名额只计一次，深汕单列。以下为已核实样本，专业初筛需结合岗位表复核。';
+ }else{
+   const open=current.filter(x=>active(x)&&status(x)==='开放'),soon=current.filter(x=>active(x)&&status(x)==='即将开始'),uncertain=current.filter(pending),fresh=current.filter(x=>x.new&&(active(x)||pending(x)));
+   box.append(metric(open.length,'报名期内','role','good'),metric(soon.length,'即将开始','clock','neutral'),metric(fresh.length,'今日新增线索','plus'),metric(uncertain.length,'待核实','info','warn'));
+   const lead=!sources.length?'暂无来源检查记录，无法判断本次是否有新岗位。':!ok?'本次未确认任何来源读取成功，不能据此判断没有新岗位。':ok<sources.length?'有 '+(sources.length-ok)+' 个来源未成功读取，结果可能不完整。':!fresh.length?'今日未发现新增的在招或待核实线索。':'新增线索中可能包含资格或时间待核实的公告。';
+   tip.append(document.createTextNode(lead+(data.pendingCount?' 另有 '+data.pendingCount+' 份公告待复核。':'')+' '));
+   const jump=node('button','', '查看来源状态（'+ok+'/'+sources.length+'）');jump.style.cssText='color:var(--violet);font-weight:600';jump.type='button';jump.onclick=()=>{el('sources').open=true;el('sources').scrollIntoView({block:'nearest'});};tip.append(jump);
+ }
+}
+function makeJob(x){
+ const article=node('article','job');
+ const head=node('div'),top=node('div','row'),loc=node('span','loc');
+ loc.append(icon('map'),document.createTextNode([x.region,x.district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' / ')||'地区未注明'));
+ top.append(loc);
+ if(!archive&&x.machine)top.append(node('span','tag warn','自动识别 · 请核原表'));
+ if(!archive&&x.new)top.append(node('span','tag fresh','新增'));
+ if(x.verified&&archive&&status(x)==='已结束')top.append(node('span','tag good','已核实'));
+ head.append(top,node('h3','',x.school||'招聘单位待核实'));
+ if(x.code||x.date)head.append(node('div','attrs',join(x.code,x.date?(/job910/.test(x.url)?'平台更新 ':/bendibao/.test(x.url)?'转载 ':'公告 ')+x.date:'')));
+ const middle=node('div','brief');
+ const isInfo=['未见对口岗位','仅应届'].includes(status(x));
+ middle.append(node('div','role',join(x.role||(isInfo?'相关公告':'岗位待核实'),countKnown(x)?x.count+' 人':(isInfo?'':'人数未注明'))));
+ if(x.group||x.kind)middle.append(node('div','attrs',join(x.group,x.kind)));
+ const right=node('div','right'),st=displayStatus(x),tone=st==='开放'?'good':st==='即将开始'?'fresh':st==='待核实'?'warn':'';
+ right.append(node('span','tag '+tone,st==='开放'?'报名期内':st));
+ let timing=x.end?'截止 '+x.end:x.start?'开始 '+x.start:!isInfo?'报名时间待核实':'';
+ if(st==='即将开始'&&x.start)timing='开始 '+x.start;
+ if(timing)right.append(node('time',st==='开放'?'em':'',timing));
+ const links=node('div','links'),url=link(x.url,/job910|bendibao/.test(x.url)?'查看线索':'公告原文'),file=link(x.file,'岗位附件');if(url)links.append(url);if(file&&x.file!==x.url)links.append(file);if(links.childElementCount)right.append(links);
+ article.append(head,middle,right);
+ const more=node('div','more');
+ if(x.match){const m=node('div','match');m.append(node('b','','提示'),node('span','',x.match));more.append(m);}
+ if(x.note||x.start||x.end){
+   const det=node('details'),sum=node('summary','','查看条件与报名时间'),arrow=icon('arrow'),block=node('div','expanded');
+   arrow.classList.add('arrow');sum.append(arrow);
+   if(x.note)block.append(node('p','',x.note));
+   if(x.start||x.end)block.append(node('p','mute',join(x.start?'开始报名 '+x.start:'',x.end?'截止报名 '+x.end:'')));
+   det.append(sum,block);more.append(det);
+ }
+ if(more.childElementCount)article.append(more);
+ return article;
+}
+function render(){
+ chart();
+ const query=el('keyword').value.trim().split(/\s+/).filter(Boolean).map(norm);
+ const stage=el('stage').value,more=el('extra').checked,filter=el('status').value;
+ document.querySelectorAll('#cities button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.value===city)));
+ el('focus').setAttribute('aria-pressed',String(el('keyword').value===school));
+ const chosen=baseRows.filter(x=>{
+   if(!more&&!first(x))return false;
+   if(city&&x.region!==city)return false;
+   if(archive&&month&&Number(x.date.slice(5,7))!==Number(month))return false;
+   if(el('bian').checked&&x.kind!=='事业编')return false;
+   if(archive&&el('major').checked&&!/^(本硕均列|硕士列入|列入 A040114).*A040114|^列入 A040114/.test(x.match||''))return false;
+   if(stage&&!stages(x).includes(stage))return false;
+   if(filter&&!(filter==='新增'?x.new:displayStatus(x)===filter))return false;
+   if(query.length){
+      const hay=norm([x.region,x.district,x.school,x.role,x.code,x.kind,x.note,x.group,x.match,x.date].join(' '));
+      if(!query.every(q=>hay.includes(q)))return false;
+   }
+   return true;
+ });
+ chosen.sort((a,b)=>{
+    if(!archive){
+      const c=rank(a)-rank(b);
+      if(c)return c;
+      const d=Number(!!b.new)-Number(!!a.new);if(d)return d;
+      const k=rank(a)===1?'start':'end';
+      if(rank(a)<=2)return String(a[k]||'9999').localeCompare(String(b[k]||'9999'));
+    }
+    return String(b.date||b.start||'').localeCompare(String(a.date||a.start||''))||String(a.school||'').localeCompare(String(b.school||''),'zh');
+ });
+ const eligible=chosen.filter(x=>archive?first(x):active(x));
+ const title=el('resultCount');title.replaceChildren(document.createTextNode('共 '),node('b','',chosen.length),document.createTextNode(' 条记录'));
+ if(eligible.length)title.append(node('span','mute sm','　'+(archive?'已核实':'在招及即将开始')+'名额 '+sum(eligible)+' 人'+(eligible.some(x=>!countKnown(x))?'（仅计已知）':'')));
+ const list=el('list');list.replaceChildren();
+ if(!chosen.length){
+   const empty=node('div','empty'),filtered=!!(city||query.length||filter||stage||month||el('major').checked||el('bian').checked),failed=!archive&&(!sources.length||!ok);
+   const hdr=filtered?'没有符合筛选条件的记录':failed?'暂时无法确认新岗位':archive?'暂无已核实的历史岗位':'暂未找到在招或待核实的岗位';
+   const help=filtered?'可尝试更换关键词或简化筛选条件。':failed?'请展开来源状态检查访问情况，或稍后重新更新。':!archive&&ok<sources.length?'部分来源访问异常，建议同时查看公告原文。':'可勾选上方选项查看其他记录。';
+   empty.append(icon(filtered?'search':failed?'info':'role'),node('h3','',hdr),node('p','',help));
+   if(filtered){const clear=node('button','','重置筛选');clear.type='button';clear.onclick=reset;empty.append(clear);}
+   list.append(empty);
+ }else{const fragment=document.createDocumentFragment();for(const job of chosen)fragment.append(makeJob(job));list.append(fragment);}
+}
+function mode(){
+ archive=location.hash==='#2025';baseRows=archive?historyRows:current;
+ const tab=archive?'archive':'latest';el(archive?'latest':'archive').removeAttribute('aria-current');el(tab).setAttribute('aria-current','page');
+ const fn=archive?'2025年招聘回顾.csv':'最新招聘.csv';el('csv').href='./'+fn;el('csv').download=fn;el('csv').title=fn;
+ el('moreText').textContent=archive?'包含待核实、仅应届等其他记录':'包含已结束、仅应届等其他记录';
+ const opt=el('status');opt.replaceChildren(new Option('全部状态',''));
+ for(const st of archive?['已结束','待核实','仅应届','已取消','未见对口岗位','已归档']:['开放','即将开始','新增','待核实','已结束','仅应届','已取消','未见对口岗位','已归档'])opt.add(new Option(st,st));
+ renderMetrics();reset();
+}
+el('updated').textContent=data.updated?'北京时间 '+data.updated:'尚未更新';
+for(const c of ['','广州','深圳','深汕']){
+ const b=node('button','',c||'全部地区');b.type='button';b.dataset.value=c;b.onclick=()=>{city=c;month='';render();};el('cities').append(b);
+}
+el('focus').onclick=()=>{const on=el('keyword').value===school;el('keyword').value=on?'':school;city='';month='';el('major').checked=el('bian').checked=false;el('stage').value='';el('status').value='';el('extra').checked=!on;render();};
+el('reset').onclick=reset;
+el('keyword').oninput=render;el('stage').onchange=render;
+el('extra').onchange=()=>{el('status').value='';render();};
+el('status').onchange=()=>{const s=el('status').value;if(s&&(archive?s!=='已结束':!['新增','开放','即将开始','待核实'].includes(s)))el('extra').checked=true;render();};
+el('sourceCount').textContent=ok+' / '+sources.length+' 成功';
+if(arr(data.todo).length){
+ el('unread').hidden=false;el('unreadCount').textContent=String(data.todo.length);
+ for(const x of data.todo){const a=link(x.url,join(x.region,x.date,x.school),false);if(a)el('todo').append(a);}
+}
+for(const s of sources){const box=node('div'),name=join(s.region,s.name)||'来源';box.append(link(s.url,name,false)||node('span','',name),node('span','tag '+(good(s)?'good':'warn'),s.status||'未检查'));el('sourceList').append(box);}
+if(!sources.length)el('sourceList').append(node('p','mute','暂无来源记录。'));
+el('logCount').textContent=logs.length+' 次';
+for(const l of logs){const tr=node('tr');for(const value of [l.time,l.found,l.added,(l.success??'—')+' / '+(l.total??'—')])tr.append(node('td','',value??'—'));el('logs').append(tr);}
+if(!logs.length){const tr=node('tr'),td=node('td','mute','暂无更新记录。');td.colSpan=4;tr.append(td);el('logs').append(tr);}
+window.addEventListener('hashchange',mode);mode();
+</script>
+</body>
+</html>

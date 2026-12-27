@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/site/
+/save-state/
+/程序/数据/缓存/
+/程序/数据/待查公告.json
+*.part
+*.log
+*.env
+.env*
+.DS_Store

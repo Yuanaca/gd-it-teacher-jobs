@@ -1,0 +1,307 @@
+{
+  "updated": "2026-12-27 21:18",
+  "sources": [
+    {
+      "name": "广州市教育局",
+      "url": "https://jyj.gz.gov.cn/yw/tzgg/index.html",
+      "region": "广州",
+      "status": "成功 · 19 条"
+    },
+    {
+      "name": "广州市人社局",
+      "url": "https://rsj.gz.gov.cn/ywzt/rszdgg/sydwgkzp/sydwzpgg/index.html",
+      "region": "广州",
+      "status": "成功 · 4 条"
+    },
+    {
+      "name": "深圳市教育局公办学校",
+      "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
+      "region": "深圳",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "深圳市教育局公告",
+      "url": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/index.html",
+      "region": "深圳",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "深圳市人社局",
+      "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
+      "region": "深圳",
+      "status": "成功 · 21 条"
+    },
+    {
+      "name": "深汕教育服务",
+      "url": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/tz/index.html",
+      "region": "深汕",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "深汕人员招聘",
+      "url": "https://www.szss.gov.cn/zzlm/rsxx/ryzp/index.html",
+      "region": "深汕",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "深汕公告通知",
+      "url": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/ggtz/index.html",
+      "region": "深汕",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "黄埔区招聘公告",
+      "url": "https://www.hp.gov.cn/xwzx/tzgg/zpgg/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "福田招考",
+      "url": "https://www.szft.gov.cn/xxgk/ztbd/ftqzkzl/index.html",
+      "region": "深圳",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "宝安区教育局",
+      "url": "https://www.baoan.gov.cn/jyj/zwgk/qt/tzgg/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "龙岗区教育局",
+      "url": "https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "龙华区教育局",
+      "url": "https://www.szlhq.gov.cn/bmxxgk/jyj/dtxx_124232/zpxx/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "光明区招考",
+      "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "大鹏新区招考",
+      "url": "https://www.dpxq.gov.cn/xxgk/xxgk/rsxx/zkzp_94974/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "海珠区招聘",
+      "url": "https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "白云区教育信息",
+      "url": "https://www.by.gov.cn/zwgk/zdlyxxgkzl/jyxxgkzl/index.html",
+      "region": "广州",
+      "status": "成功 · 15 条"
+    },
+    {
+      "name": "荔湾区招聘",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "南沙区教育",
+      "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/jyxx/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "天河区教育局",
+      "url": "https://www.thnet.gov.cn/gzjg/qzf/qjyj/tzgg/rszp/index.html",
+      "region": "广州",
+      "status": "成功 · 21 条"
+    },
+    {
+      "name": "越秀区招聘",
+      "url": "https://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "花都区教育局",
+      "url": "https://www.huadu.gov.cn/gzjg/qzfgzbm/qjyj/tzgg/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "花都区招考",
+      "url": "https://www.huadu.gov.cn/zwfw/jyly6/jyaz/zkgg/index.html",
+      "region": "广州",
+      "status": "成功 · 10 条"
+    },
+    {
+      "name": "番禺区招考",
+      "url": "https://www.panyu.gov.cn/zwgk/rsgk/zkxx/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "从化区事业单位招聘",
+      "url": "https://www.conghua.gov.cn/zfjg/qrlzyhshbzj/sydwzp/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "增城区教育局",
+      "url": "https://www.zc.gov.cn/jg/qzfbm/qjyj/tzgg/index.html",
+      "region": "广州",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "深圳政府在线招考",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/index.html",
+      "region": "深圳",
+      "status": "成功 · 10 条"
+    },
+    {
+      "name": "深圳政府在线学校",
+      "url": "https://www.sz.gov.cn/school/tzgg/index.html",
+      "region": "深圳",
+      "status": "成功 · 10 条"
+    },
+    {
+      "name": "深圳市考试院",
+      "url": "https://hrss.sz.gov.cn/szksy/zwgk/tzgg/index.html",
+      "region": "深圳",
+      "status": "成功 · 10 条"
+    },
+    {
+      "name": "南山区教育招聘",
+      "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
+      "region": "深圳",
+      "status": "成功 · 20 条"
+    },
+    {
+      "name": "宝安区人员招聘",
+      "url": "https://www.baoan.gov.cn/jyj/zwgk/rsxx/ryzp/index.html",
+      "region": "深圳",
+      "status": "失败 · 栏目未读取"
+    },
+    {
+      "name": "深圳市第二高级中学深汕实验学校",
+      "url": "https://www.egsssy.cn/sys-nr/?g=13",
+      "region": "深汕",
+      "status": "成功 · 20 条"
+    }
+  ],
+  "current": [
+    {
+      "code": "",
+      "file": "",
+      "start": "",
+      "end": "2026-12-31",
+      "verified": false,
+      "status": "待核实",
+      "region": "深圳",
+      "district": "市属",
+      "school": "深圳市云端学校",
+      "role": "中学信息科技代课教师（初中）",
+      "count": 1,
+      "group": "面向社会",
+      "kind": "产假代岗 · 劳务派遣",
+      "date": "2026-12-17",
+      "url": "https://sz.bendibao.com/job/20261217/1016856.shtm",
+      "match": "含教育技术相关专业，需校方确认",
+      "note": "转载公告写明 12 月 31 日前提交，未注明时点。七至九年级，计算机、教育技术等相关专业本科及以上，持初中及以上相应学科教师资格证。一般不超过 40 岁。中学教学经历及编程、人工智能课程开发能力优先。先向校方核实是否仍收简历及邮箱。",
+      "machine": false,
+      "evidence": "线索待核实",
+      "first": "2026-12-27",
+      "change": "",
+      "new": true
+    },
+    {
+      "code": "",
+      "file": "",
+      "start": "",
+      "end": "",
+      "verified": false,
+      "status": "待核实",
+      "region": "广州",
+      "district": "花都区",
+      "school": "广州市花都区花广金狮学校",
+      "role": "中小学信息技术教师（骨干教师）",
+      "count": 1,
+      "group": "有教学经验",
+      "kind": "民办 · 全职",
+      "date": "2026-12-26",
+      "url": "https://www.job910.com/jobs_view_696897.html",
+      "match": "计算机相关专业，需确认教育技术是否认可",
+      "note": "万行教师平台更新日期。全日制本科及以上、专业对口、有教资，要求 2 年以上经验，关注编程、竞赛与创新实践。2027 年 8 月 1 日为到岗时间，未写报名截止日。",
+      "machine": false,
+      "evidence": "线索待核实",
+      "first": "2026-12-27",
+      "change": "",
+      "new": true
+    },
+    {
+      "code": "",
+      "file": "",
+      "start": "",
+      "end": "",
+      "verified": false,
+      "status": "待核实",
+      "region": "深圳",
+      "district": "龙华区",
+      "school": "深圳市龙华区万科双语学校",
+      "role": "初中信息技术教师",
+      "count": 3,
+      "group": "有相关教学经验",
+      "kind": "民办 · 全职",
+      "date": "2026-12-17",
+      "url": "https://www.job910.com/jobs_view_682228.html",
+      "match": "招聘平台线索，专业待核实",
+      "note": "万行教师平台更新日期。要求第一学历为全日制本科、学士及以上，相应教师资格证，至少 2 年相关学科教学经验。2027 年 2 月 15 日为到岗时间，未写报名截止日。",
+      "machine": false,
+      "evidence": "线索待核实",
+      "first": "2026-12-27",
+      "change": "",
+      "new": true
+    },
+    {
+      "region": "广州",
+      "district": "市属",
+      "school": "清华附中湾区学校",
+      "role": "信息技术教师",
+      "code": "1-22",
+      "count": 2,
+      "group": "不限",
+      "kind": "事业编",
+      "date": "2026-05-09",
+      "start": "2026-05-13 09:00",
+      "end": "2026-05-19 17:00",
+      "verified": true,
+      "status": "已结束",
+      "url": "https://jyj.gz.gov.cn/yw/tzgg/content/post_10803656.html",
+      "file": "https://jyj.gz.gov.cn/attachment/8/8020/8020141/10803656.zip",
+      "match": "本硕均列 B040104 / A040114",
+      "note": "已结束，保留供对比。硕士专业列出现代教育技术，本科列出教育技术学。仅以本科报考另有职称或竞赛要求。",
+      "machine": false,
+      "evidence": "已核实",
+      "first": "2026-12-27",
+      "change": "",
+      "new": false
+    }
+  ],
+  "log": [
+    {
+      "time": "2026-12-27 21:18",
+      "found": 3,
+      "added": 3,
+      "success": 23,
+      "total": 32
+    }
+  ],
+  "todo": [],
+  "articles": null,
+  "graduateNotices": null
+}
