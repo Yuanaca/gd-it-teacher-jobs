@@ -99,14 +99,19 @@ def inspect_article(info):
     if not read_n and not matches and not tasks and not other_subject:tasks.append(dict(file='',reason='无可读岗位表，需核对正文及图片'))
     if re.search('取消|变更|更正|调整|补充公告|延长|延期',title):tasks.append(dict(file='',reason='核对是否变更原岗位或截止时间'))
     return matches,[dict(**base,school=title,**t) for t in tasks],skip
-def collect(days=45):
+def collect(days=45,selected=None):
+    selected=SOURCES if selected is None else selected
     cutoff=(now()-timedelta(days=days)).strftime('%Y-%m-%d')
     sources=[];queue={};omitted=0;todo=[];jobs=[];seen=set()
-    for (reg,n,u),result in zip(SOURCES,many(listpage,SOURCES,workers=6)):
+    for (reg,n,u),result in zip(selected,many(listpage,selected,workers=6)):
         source=dict(name=n,url=u,region=reg)
         if isinstance(result,tuple) and result[0]=='ERROR':
             reason=result[2]
-            source.update(status='失败 · '+('连接超时' if 'timed out' in reason.lower() or 'timeout' in reason.lower() else '栏目未读取'),error=reason)
+            kind='栏目未读取'
+            for pattern,label in [('HTTP Error 40[13]','访问受限'),('HTTP Error 404','页面不存在'),('CERTIFICATE_VERIFY_FAILED','证书校验失败'),('timed out|timeout','连接超时'),('SSL|handshake','安全连接失败'),('没有可解析','未识别列表'),('reset by peer|10054','连接中断')]:
+                if re.search(pattern,reason,re.I):
+                    kind=label;break
+            source.update(status='失败 · '+kind,error=reason)
         else:
             source.update(status='成功 · '+str(len(result))+' 条')
             for link,title,date in result:

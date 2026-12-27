@@ -107,11 +107,38 @@ def public_scan(scan):
     scan['todo']=list({item['url']:{k:item.get(k,'') for k in ('school','url','date','region','source')}
                        for item in scan.get('todo',[]) if item.get('url','').startswith('https://')}.values())
     return scan
+def regional_scan(days):
+    from fetcher import SOURCES
+    scan=public_scan(collect(days,[s for s in SOURCES if s[0] in ('深圳','深汕')]))
+    write(OUT/'shenzhen.json',scan)
+    for source in scan['sources']:
+        print(source['name'],source['status'])
+
+def merge_scan(days,part):
+    from fetcher import SOURCES
+    if not part or part.get('updated','')[:10]!=str(now())[:10]:
+        return public_scan(collect(days))
+    # 已成功和明确不接受访问的栏目不重复请求，其他栏目按常规方式重试一次。
+    keep={s['url']:s for s in part['sources'] if s['status'].startswith('成功') or '访问受限' in s['status']}
+    result=collect(days,[s for s in SOURCES if s[2] not in keep])
+    keep.update({s['url']:s for s in result['sources']})
+    result['sources']=[keep[u] for _,_,u in SOURCES if u in keep]
+    for name in ('jobs','todo'):
+        result[name]=part[name]+result[name]
+    for name in ('articles','graduateNotices'):
+        result[name]+=part[name]
+    return public_scan(result)
+
 def main():
     arg=argparse.ArgumentParser(description=__doc__)
     arg.add_argument('--render',action='store_true',help='只合并本地人工核实数据，不联网')
     arg.add_argument('--days',type=int,default=45,help='栏目首页公告回看天数，默认 45')
+    arg.add_argument('--shenzhen',action='store_true',help='单独生成深圳及深汕的公开记录')
+    arg.add_argument('--merge',action='store_true',help='使用同日记录并检查其他栏目')
     opt=arg.parse_args()
+    if opt.shenzhen:
+        regional_scan(opt.days)
+        return
     history=dedup(read(DATA/'广州2025.json',[])+read(DATA/'深圳2025.json',[]))
     history.sort(key=lambda x:(x['date'],x['school']),reverse=True)
     prev=read(STATE,dict(current=[],sources=[],todo=[],log=[],updated='尚未联网'))
@@ -120,7 +147,7 @@ def main():
         scan={**prev,'jobs':[]}
     else:
         print('正在检查各地政府栏目和岗位附件，请稍候。',flush=True)
-        scan=public_scan(collect(opt.days))
+        scan=merge_scan(opt.days,read(OUT/'shenzhen.json',{}) if opt.merge else {})
     t=now()
     current=reconcile(prev['current'],scan['jobs'],manual,t)
     ok=sum(s['status'].startswith('成功') for s in scan['sources'])

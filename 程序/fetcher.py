@@ -18,7 +18,7 @@ def clean(s):
 def safe(u):
     try:
         p=urlsplit(u)
-        return bool(p.scheme in ('http','https') and p.hostname and (p.hostname.endswith('.gov.cn') or p.hostname in ('www.egsssy.cn','egsssy.cn')) and p.username is None and p.password is None and p.port in (None,80,443))
+        return bool(p.scheme in ('http','https') and p.hostname and (p.hostname.endswith('.gov.cn') or p.hostname in ('www.egsssy.cn','egsssy.cn','www.shenzhong.net','www.sfls.net.cn')) and p.username is None and p.password is None and p.port in (None,80,443))
     except ValueError:return False
 def normalize(u):
     p=urlsplit(urldefrag(u.strip())[0])
@@ -109,7 +109,7 @@ def targets(u,ttl=3600):
     d=page(u,ttl=ttl)
     result={}
     for addr,t,a in links(d,u):
-        if 'post_' not in addr and '/sys-nd/' not in addr and 'nd.jsp?id=' not in addr and not re.search(r'/(?:t?\d{6,}|\d{4}-\d{2})',addr):continue
+        if 'post_' not in addr and '/textnewslist_25/' not in addr and '/sys-nd/' not in addr and 'nd.jsp?id=' not in addr and not re.search(r'/(?:t?\d{6,}|\d{4}-\d{2})',addr):continue
         if len(t)<6:continue
         day=_post_date(a)
         old,prev=result.get(addr,('',''))

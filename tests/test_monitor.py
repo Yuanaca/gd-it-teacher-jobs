@@ -19,3 +19,18 @@ class TrackingTests(unittest.TestCase):
         b=reconcile(a,[],[],datetime(2026,1,19))
         self.assertFalse(b[0]['new'])
         self.assertEqual(stage(b[0],datetime(2026,1,20,16,31)),'已结束')
+
+    def test_merge(self):
+        from monitor import merge_scan,now
+        from unittest.mock import patch
+        items=[['广州','甲','https://example.gov.cn/a'],['深圳','乙','https://example.gov.cn/b'],['深汕','丙','https://example.gov.cn/c']]
+        def make(sources):
+            return dict(updated=str(now())[:16],jobs=[],todo=[],articles=1,graduateNotices=0,
+                        sources=[dict(region=r,name=n,url=u,status="成功 · 10 条") for r,n,u in sources])
+        partial=make(items[1:])
+        partial["sources"][1]["status"]="失败 · 连接超时"
+        with patch("fetcher.SOURCES",items),patch("monitor.collect",return_value=make(items[::2])) as read:
+            result=merge_scan(45,partial)
+            read.assert_called_once_with(45,items[::2])
+            self.assertEqual([x["name"] for x in result["sources"]],["甲","乙","丙"])
+            self.assertEqual(result["articles"],2)
