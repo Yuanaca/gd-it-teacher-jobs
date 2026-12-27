@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 21:18",
+  "updated": "2026-12-27 21:39",
   "sources": [
     {
       "name": "广州市教育局",
@@ -17,19 +17,19 @@
       "name": "深圳市教育局公办学校",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深圳市教育局公告",
       "url": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/index.html",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深圳市人社局",
       "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
       "region": "深圳",
-      "status": "成功 · 21 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深汕教育服务",
@@ -59,7 +59,7 @@
       "name": "福田招考",
       "url": "https://www.szft.gov.cn/xxgk/ztbd/ftqzkzl/index.html",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 连接超时"
     },
     {
       "name": "宝安区教育局",
@@ -161,25 +161,25 @@
       "name": "深圳政府在线招考",
       "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "成功 · 10 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深圳政府在线学校",
       "url": "https://www.sz.gov.cn/school/tzgg/index.html",
       "region": "深圳",
-      "status": "成功 · 10 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "深圳市考试院",
       "url": "https://hrss.sz.gov.cn/szksy/zwgk/tzgg/index.html",
       "region": "深圳",
-      "status": "成功 · 10 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "南山区教育招聘",
       "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "宝安区人员招聘",
@@ -294,14 +294,14 @@
   ],
   "log": [
     {
-      "time": "2026-12-27 21:18",
+      "time": "2026-12-27 21:39",
       "found": 3,
       "added": 3,
-      "success": 23,
+      "success": 15,
       "total": 32
     }
   ],
   "todo": [],
-  "articles": null,
-  "graduateNotices": null
+  "articles": 3,
+  "graduateNotices": 1
 }
