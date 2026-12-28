@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-27 21:44",
+  "updated": "2026-12-28 14:34",
   "sources": [
     {
       "name": "广州市教育局",
       "url": "https://jyj.gz.gov.cn/yw/tzgg/index.html",
       "region": "广州",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 19 条"
     },
     {
       "name": "广州市人社局",
       "url": "https://rsj.gz.gov.cn/ywzt/rszdgg/sydwgkzp/sydwzpgg/index.html",
       "region": "广州",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 4 条"
     },
     {
       "name": "深圳市教育局公办学校",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "成功 · 20 条"
     },
     {
       "name": "深圳市教育局公告",
@@ -29,25 +29,25 @@
       "name": "深圳市人社局",
       "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
       "region": "深圳",
-      "status": "成功 · 21 条"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "深汕教育服务",
       "url": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/tz/index.html",
       "region": "深汕",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "深汕人员招聘",
       "url": "https://www.szss.gov.cn/zzlm/rsxx/ryzp/index.html",
       "region": "深汕",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "深汕公告通知",
       "url": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/ggtz/index.html",
       "region": "深汕",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "黄埔区招聘公告",
@@ -65,31 +65,31 @@
       "name": "宝安区教育局",
       "url": "https://www.baoan.gov.cn/jyj/zwgk/qt/tzgg/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "龙岗区教育局",
       "url": "https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "成功 · 20 条"
     },
     {
       "name": "龙华区教育局",
       "url": "https://www.szlhq.gov.cn/bmxxgk/jyj/dtxx_124232/zpxx/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "光明区招考",
       "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "大鹏新区招考",
       "url": "https://www.dpxq.gov.cn/xxgk/xxgk/rsxx/zkzp_94974/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "海珠区招聘",
@@ -173,19 +173,19 @@
       "name": "深圳市考试院",
       "url": "https://hrss.sz.gov.cn/szksy/zwgk/tzgg/index.html",
       "region": "深圳",
-      "status": "失败 · 证书校验失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "南山区教育招聘",
       "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "宝安区人员招聘",
       "url": "https://www.baoan.gov.cn/jyj/zwgk/rsxx/ryzp/index.html",
       "region": "深圳",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 20 条"
     },
     {
       "name": "深圳市第二高级中学深汕实验学校",
@@ -229,7 +229,7 @@
       "evidence": "线索待核实",
       "first": "2026-12-27",
       "change": "",
-      "new": true
+      "new": false
     },
     {
       "code": "",
@@ -253,7 +253,7 @@
       "evidence": "线索待核实",
       "first": "2026-12-27",
       "change": "",
-      "new": true
+      "new": false
     },
     {
       "code": "",
@@ -277,7 +277,7 @@
       "evidence": "线索待核实",
       "first": "2026-12-27",
       "change": "",
-      "new": true
+      "new": false
     },
     {
       "region": "广州",
@@ -311,9 +311,31 @@
       "added": 3,
       "success": 20,
       "total": 34
+    },
+    {
+      "time": "2026-12-28 14:34",
+      "found": 3,
+      "added": 0,
+      "success": 23,
+      "total": 34
     }
   ],
-  "todo": [],
-  "articles": 10,
-  "graduateNotices": 4
+  "todo": [
+    {
+      "school": "翻身实验学校(西校区)急聘初中物理、初中语文、高中体育和心理健康教师",
+      "url": "https://www.baoan.gov.cn/jyj/zwgk/rsxx/ryzp/content/post_13096820.html",
+      "date": "2026-12-04",
+      "region": "深圳",
+      "source": "宝安区人员招聘"
+    },
+    {
+      "school": "福民学校诚聘2026秋季小学英语教师",
+      "url": "https://www.baoan.gov.cn/jyj/zwgk/rsxx/ryzp/content/post_13083980.html",
+      "date": "2026-11-27",
+      "region": "深圳",
+      "source": "宝安区人员招聘"
+    }
+  ],
+  "articles": 8,
+  "graduateNotices": 5
 }
