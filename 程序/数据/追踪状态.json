@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 14:28",
+  "updated": "2026-12-31 14:23",
   "sources": [
     {
       "name": "广州市教育局",
@@ -17,7 +17,7 @@
       "name": "深圳市教育局公办学校",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "成功 · 20 条"
     },
     {
       "name": "深圳市教育局公告",
@@ -29,7 +29,7 @@
       "name": "深圳市人社局",
       "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 证书校验失败"
     },
     {
       "name": "深汕教育服务",
@@ -47,7 +47,7 @@
       "name": "深汕公告通知",
       "url": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/ggtz/index.html",
       "region": "深汕",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "黄埔区招聘公告",
@@ -77,19 +77,19 @@
       "name": "龙华区教育局",
       "url": "https://www.szlhq.gov.cn/bmxxgk/jyj/dtxx_124232/zpxx/index.html",
       "region": "深圳",
-      "status": "失败 · 连接超时"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "光明区招考",
       "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "大鹏新区招考",
       "url": "https://www.dpxq.gov.cn/xxgk/xxgk/rsxx/zkzp_94974/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "海珠区招聘",
@@ -143,7 +143,7 @@
       "name": "番禺区招考",
       "url": "https://www.panyu.gov.cn/zwgk/rsgk/zkxx/index.html",
       "region": "广州",
-      "status": "成功 · 20 条"
+      "status": "失败 · 栏目未读取"
     },
     {
       "name": "从化区事业单位招聘",
@@ -161,13 +161,13 @@
       "name": "深圳政府在线招考",
       "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/rsxx/zkzp/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "成功 · 10 条"
     },
     {
       "name": "深圳政府在线学校",
       "url": "https://www.sz.gov.cn/school/tzgg/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "成功 · 10 条"
     },
     {
       "name": "深圳市考试院",
@@ -179,7 +179,7 @@
       "name": "南山区教育招聘",
       "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "宝安区人员招聘",
@@ -332,9 +332,16 @@
       "added": 0,
       "success": 18,
       "total": 34
+    },
+    {
+      "time": "2026-12-31 14:23",
+      "found": 3,
+      "added": 0,
+      "success": 20,
+      "total": 34
     }
   ],
   "todo": [],
   "articles": 5,
-  "graduateNotices": 1
+  "graduateNotices": 4
 }
