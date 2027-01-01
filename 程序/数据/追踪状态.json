@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 14:23",
+  "updated": "2027-01-01 14:56",
   "sources": [
     {
       "name": "广州市教育局",
@@ -17,7 +17,7 @@
       "name": "深圳市教育局公办学校",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/index.html",
       "region": "深圳",
-      "status": "成功 · 20 条"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "深圳市教育局公告",
@@ -29,25 +29,25 @@
       "name": "深圳市人社局",
       "url": "https://hrss.sz.gov.cn/gzryzk/index.html",
       "region": "深圳",
-      "status": "失败 · 证书校验失败"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "深汕教育服务",
       "url": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/tz/index.html",
       "region": "深汕",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "深汕人员招聘",
       "url": "https://www.szss.gov.cn/zzlm/rsxx/ryzp/index.html",
       "region": "深汕",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "深汕公告通知",
       "url": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/ggtz/index.html",
       "region": "深汕",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接中断"
     },
     {
       "name": "黄埔区招聘公告",
@@ -71,7 +71,7 @@
       "name": "龙岗区教育局",
       "url": "https://www.lg.gov.cn/bmzz/jyj/xxgk/rsxx/index.html",
       "region": "深圳",
-      "status": "失败 · 安全连接失败"
+      "status": "失败 · 连接超时"
     },
     {
       "name": "龙华区教育局",
@@ -89,7 +89,7 @@
       "name": "大鹏新区招考",
       "url": "https://www.dpxq.gov.cn/xxgk/xxgk/rsxx/zkzp_94974/index.html",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "海珠区招聘",
@@ -143,7 +143,7 @@
       "name": "番禺区招考",
       "url": "https://www.panyu.gov.cn/zwgk/rsgk/zkxx/index.html",
       "region": "广州",
-      "status": "失败 · 栏目未读取"
+      "status": "成功 · 20 条"
     },
     {
       "name": "从化区事业单位招聘",
@@ -179,7 +179,7 @@
       "name": "南山区教育招聘",
       "url": "https://www.szns.gov.cn/bsfw/ztfw/jypx/tzgg28/ryzp/",
       "region": "深圳",
-      "status": "失败 · 连接中断"
+      "status": "失败 · 安全连接失败"
     },
     {
       "name": "宝安区人员招聘",
@@ -207,30 +207,6 @@
     }
   ],
   "current": [
-    {
-      "code": "",
-      "file": "",
-      "start": "",
-      "end": "2026-12-31",
-      "verified": false,
-      "status": "待核实",
-      "region": "深圳",
-      "district": "市属",
-      "school": "深圳市云端学校",
-      "role": "中学信息科技代课教师（初中）",
-      "count": 1,
-      "group": "面向社会",
-      "kind": "产假代岗 · 劳务派遣",
-      "date": "2026-12-17",
-      "url": "https://sz.bendibao.com/job/20261217/1016856.shtm",
-      "match": "含教育技术相关专业，需校方确认",
-      "note": "转载公告写明 12 月 31 日前提交，未注明时点。七至九年级，计算机、教育技术等相关专业本科及以上，持初中及以上相应学科教师资格证。一般不超过 40 岁。中学教学经历及编程、人工智能课程开发能力优先。先向校方核实是否仍收简历及邮箱。",
-      "machine": false,
-      "evidence": "线索待核实",
-      "first": "2026-12-27",
-      "change": "",
-      "new": false
-    },
     {
       "code": "",
       "file": "",
@@ -302,6 +278,30 @@
       "first": "2026-12-27",
       "change": "",
       "new": false
+    },
+    {
+      "code": "",
+      "file": "",
+      "start": "",
+      "end": "2026-12-31",
+      "verified": false,
+      "status": "已结束",
+      "region": "深圳",
+      "district": "市属",
+      "school": "深圳市云端学校",
+      "role": "中学信息科技代课教师（初中）",
+      "count": 1,
+      "group": "面向社会",
+      "kind": "产假代岗 · 劳务派遣",
+      "date": "2026-12-17",
+      "url": "https://sz.bendibao.com/job/20261217/1016856.shtm",
+      "match": "含教育技术相关专业，需校方确认",
+      "note": "转载公告写明 12 月 31 日前提交，未注明时点。七至九年级，计算机、教育技术等相关专业本科及以上，持初中及以上相应学科教师资格证。一般不超过 40 岁。中学教学经历及编程、人工智能课程开发能力优先。先向校方核实是否仍收简历及邮箱。",
+      "machine": false,
+      "evidence": "线索待核实",
+      "first": "2026-12-27",
+      "change": "2027-01-01",
+      "new": false
     }
   ],
   "log": [
@@ -339,9 +339,16 @@
       "added": 0,
       "success": 20,
       "total": 34
+    },
+    {
+      "time": "2027-01-01 14:56",
+      "found": 2,
+      "added": 0,
+      "success": 20,
+      "total": 34
     }
   ],
   "todo": [],
   "articles": 5,
-  "graduateNotices": 4
+  "graduateNotices": 1
 }
